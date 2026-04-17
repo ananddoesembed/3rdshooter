@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena Duel 3D Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <header class="hud">
+      <h1>Arena Duel</h1>
+      <div class="hud-row">
+        <span id="playerHealth">Player HP: 100</span>
+        <span id="enemyHealth">Enemy HP: 100</span>
+        <span id="statusText">Fight!</span>
+      </div>
+      <p class="controls">Controls: Arrow Keys to move, Space to shoot</p>
+    </header>
+
+    <section class="arena-wrap">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="3D arena shooter game"></canvas>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
